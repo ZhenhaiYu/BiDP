@@ -3,18 +3,18 @@
 Official PyTorch implementation of the paper:  
 **"BiDP: Bidirectional Dynamic Prompting for Point-supervised Video Moment Retrieval."**  
 [[📄 Paper Link](#)]]
+We will update our code repository as the submission status of the papers changes.
 
 ---
 
 ## 🧠 Overview
-This repository contains the official implementation of our paper *"BiDP: Bidirectional Dynamic Prompting for Point-supervised Video Moment Retrieval."*, which focuses on **video understanding** in the field of deep learning.  
-Our approach aims to [].
+This repository contains the official implementation of our paper *"BiDP: Bidirectional Dynamic Prompting for Point-supervised Video Moment Retrieval."*, which focuses on **video understanding** in the field of deep learning.
 
 ---
 
 ## 🏗️ Architecture
 <p align="center">
-  <img src="figure2.png" alt="Framework Overview" width="80%">
+  <img src="figure.png" alt="Framework Overview" width="80%">
 </p>
 
 **Figure:** The overall architecture of the proposed framework.
